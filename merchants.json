@@ -1,0 +1,1730 @@
+{
+  "2nd and charles": {
+    "name": "2nd & Charles",
+    "category": "Shopping"
+  },
+  "360 checking": {
+    "name": "Capital One 360 Checking",
+    "category": "Banking & Transfers"
+  },
+  "7 eleven": {
+    "name": "7-Eleven",
+    "category": "Gas & Convenience"
+  },
+  "actblue": {
+    "name": "ActBlue",
+    "category": "Donations & Political"
+  },
+  "adopted com": {
+    "name": "Adopted.com",
+    "category": "Subscriptions"
+  },
+  "aff print pod": {
+    "name": "AFF Print POD",
+    "category": "Shopping"
+  },
+  "aged cured": {
+    "name": "Aged & Cured",
+    "category": "Groceries"
+  },
+  "airgarage": {
+    "name": "AirGarage Parking",
+    "category": "Parking"
+  },
+  "airship oddities": {
+    "name": "Airship Oddities",
+    "category": "Shopping"
+  },
+  "akhi sushi": {
+    "name": "Akhi Sushi",
+    "category": "Dining"
+  },
+  "amazon": {
+    "name": "Amazon",
+    "category": "Shopping"
+  },
+  "american museum of natu": {
+    "name": "American Museum of Natural History",
+    "category": "Entertainment"
+  },
+  "amnh": {
+    "name": "American Museum of Natural History",
+    "category": "Entertainment"
+  },
+  "amtrak": {
+    "name": "Amtrak",
+    "category": "Travel & Transit"
+  },
+  "amzn": {
+    "name": "Amazon",
+    "category": "Shopping"
+  },
+  "annie bailey": {
+    "name": "Annie Bailey's Irish Public House",
+    "category": "Dining"
+  },
+  "anthro new england": {
+    "name": "Anthro New England",
+    "category": "Entertainment"
+  },
+  "anthrocon": {
+    "name": "Anthrocon",
+    "category": "Entertainment"
+  },
+  "appalachian": {
+    "name": "Appalachian Brewing Co.",
+    "category": "Dining"
+  },
+  "applebees": {
+    "name": "Applebee's",
+    "category": "Dining"
+  },
+  "arooga": {
+    "name": "Arooga's Grille House",
+    "category": "Dining"
+  },
+  "art battle": {
+    "name": "Art Battle",
+    "category": "Entertainment"
+  },
+  "art of recycle": {
+    "name": "Art of Recycle",
+    "category": "Shopping"
+  },
+  "auntie anne": {
+    "name": "Auntie Anne's",
+    "category": "Dining"
+  },
+  "autobrush": {
+    "name": "AutoBrush",
+    "category": "Pharmacy & Health"
+  },
+  "barnes noble": {
+    "name": "Barnes & Noble",
+    "category": "Shopping"
+  },
+  "best buy": {
+    "name": "Best Buy",
+    "category": "Shopping"
+  },
+  "bestbuy": {
+    "name": "Best Buy",
+    "category": "Shopping"
+  },
+  "bierhall brewing": {
+    "name": "BierHall Brewing Company",
+    "category": "Dining"
+  },
+  "bill bar bgr": {
+    "name": "Bill's Bar & Burger",
+    "category": "Dining"
+  },
+  "bj s restaurant": {
+    "name": "BJ's Restaurant & Brewhouse",
+    "category": "Dining"
+  },
+  "bjs com": {
+    "name": "BJ's Wholesale Club",
+    "category": "Groceries"
+  },
+  "bjs membership": {
+    "name": "BJ's Wholesale Club",
+    "category": "Groceries"
+  },
+  "bjs wholesale": {
+    "name": "BJ's Wholesale Club",
+    "category": "Groceries"
+  },
+  "bob evans": {
+    "name": "Bob Evans",
+    "category": "Dining"
+  },
+  "book of mormon": {
+    "name": "The Book of Mormon (Broadway)",
+    "category": "Entertainment"
+  },
+  "books a million": {
+    "name": "Books-A-Million",
+    "category": "Shopping"
+  },
+  "boot barn": {
+    "name": "Boot Barn",
+    "category": "Shopping"
+  },
+  "boston scally": {
+    "name": "Boston Scally Co.",
+    "category": "Shopping"
+  },
+  "bound studio": {
+    "name": "Bound Studio",
+    "category": "Personal Care"
+  },
+  "brewers outlet": {
+    "name": "Brewers Outlet",
+    "category": "Dining"
+  },
+  "brick taxes": {
+    "name": "Brick Taxes LLC",
+    "category": "Bills & Services"
+  },
+  "bricker s french fries": {
+    "name": "Bricker's French Fries",
+    "category": "Dining"
+  },
+  "brimmers license": {
+    "name": "Brimmer's License Service",
+    "category": "Auto & DMV"
+  },
+  "brueggers": {
+    "name": "Bruegger's Bagels",
+    "category": "Dining"
+  },
+  "build a bear": {
+    "name": "Build-A-Bear Workshop",
+    "category": "Shopping"
+  },
+  "building character": {
+    "name": "Building Character",
+    "category": "Shopping"
+  },
+  "burger king": {
+    "name": "Burger King",
+    "category": "Dining"
+  },
+  "buyeliteedge": {
+    "name": "BuyEliteEdge",
+    "category": "Shopping"
+  },
+  "byte size treasure": {
+    "name": "Byte Size Treasure",
+    "category": "Shopping"
+  },
+  "cabbage hill": {
+    "name": "Cabbage Hill Schnitzel Haus",
+    "category": "Dining"
+  },
+  "cafe 1832": {
+    "name": "Cafe 1832",
+    "category": "Dining"
+  },
+  "cafe at stras": {
+    "name": "Cafe 1832 At Strasburg",
+    "category": "Dining"
+  },
+  "cafe1": {
+    "name": "Cafe 1",
+    "category": "Dining"
+  },
+  "capital one": {
+    "name": "Capital One",
+    "category": "Credit Card Payment"
+  },
+  "carrabbas": {
+    "name": "Carrabba's Italian Grill",
+    "category": "Dining"
+  },
+  "cartisan": {
+    "name": "Cartisan",
+    "category": "Shopping"
+  },
+  "cass railroad": {
+    "name": "Cass Scenic Railroad Gift Shop",
+    "category": "Entertainment"
+  },
+  "central market": {
+    "name": "Lancaster Central Market",
+    "category": "Groceries"
+  },
+  "chase credit crd": {
+    "name": "Chase Credit Card",
+    "category": "Credit Card Payment"
+  },
+  "check #": {
+    "name": "Check Cashed",
+    "category": "Banking & Transfers"
+  },
+  "check #318 cashed": {
+    "name": "Check #318 Cashed - Maggies Wedding",
+    "category": "Wedding Gift"
+  },
+  "chellas arepa": {
+    "name": "Chellas Arepa Kitchen",
+    "category": "Dining"
+  },
+  "cherry hill": {
+    "name": "Cherry Hill",
+    "category": "Shopping"
+  },
+  "chili s": {
+    "name": "Chili's Grill & Bar",
+    "category": "Dining"
+  },
+  "chronicle": {
+    "name": "Chronicle Books / Media",
+    "category": "Shopping"
+  },
+  "city self storag": {
+    "name": "City Self Storage",
+    "category": "Bills & Services"
+  },
+  "city self storage": {
+    "name": "City Self Storage",
+    "category": "Bills & Services"
+  },
+  "clunky picnic": {
+    "name": "Clunky Picnic",
+    "category": "Shopping"
+  },
+  "cns concessions": {
+    "name": "CNS Concessions",
+    "category": "Dining"
+  },
+  "coca cola": {
+    "name": "Coca-Cola Vending",
+    "category": "Dining"
+  },
+  "coey shy": {
+    "name": "Coey Shy",
+    "category": "Shopping"
+  },
+  "colonial parking": {
+    "name": "Colonial Parking",
+    "category": "Parking"
+  },
+  "comenity pay": {
+    "name": "Comenity Credit Card",
+    "category": "Credit Card Payment"
+  },
+  "comfort kingdom": {
+    "name": "Comfort Kingdom",
+    "category": "Shopping"
+  },
+  "comm of pa": {
+    "name": "Commonwealth of Pennsylvania",
+    "category": "Government & Taxes"
+  },
+  "commwlthofpapath": {
+    "name": "PA Department of Revenue",
+    "category": "Government & Taxes"
+  },
+  "con store": {
+    "name": "Con Store",
+    "category": "Shopping"
+  },
+  "conestoga restaura": {
+    "name": "Conestoga Restaurant",
+    "category": "Dining"
+  },
+  "control": {
+    "name": "Control+ Data Security App",
+    "category": "Software & Apps"
+  },
+  "corgibeans": {
+    "name": "Corgibeans",
+    "category": "Shopping"
+  },
+  "cork factory hotel": {
+    "name": "Cork Factory Hotel",
+    "category": "Travel & Transit"
+  },
+  "costco": {
+    "name": "Costco",
+    "category": "Groceries"
+  },
+  "cpl hager lots": {
+    "name": "Colonial Parking Hager Lots",
+    "category": "Parking"
+  },
+  "creative long island": {
+    "name": "Creative Events NYC",
+    "category": "Entertainment"
+  },
+  "creature cottage": {
+    "name": "Creature Cottage",
+    "category": "Shopping"
+  },
+  "curb nyc taxi": {
+    "name": "Curb NYC Taxi",
+    "category": "Travel & Transit"
+  },
+  "cvs": {
+    "name": "CVS Pharmacy",
+    "category": "Pharmacy & Health"
+  },
+  "daadi snacks": {
+    "name": "Daadi Snacks",
+    "category": "Groceries"
+  },
+  "david l lawrenc": {
+    "name": "David L. Lawrence Convention Center",
+    "category": "Entertainment"
+  },
+  "dbitpro llc payroll": {
+    "name": "Payroll Deposit",
+    "category": "Income / Deposits"
+  },
+  "dd br": {
+    "name": "Dunkin' / Baskin-Robbins",
+    "category": "Dining"
+  },
+  "dearpersonco": {
+    "name": "Dearpersonco",
+    "category": "Shopping"
+  },
+  "deltacare": {
+    "name": "DeltaCare",
+    "category": "Insurance"
+  },
+  "denny s": {
+    "name": "Denny's",
+    "category": "Dining"
+  },
+  "dept of health id": {
+    "name": "PA Dept of Health Vital Records",
+    "category": "Government & Taxes"
+  },
+  "dollar tree": {
+    "name": "Dollar Tree",
+    "category": "Shopping"
+  },
+  "don juan and migue": {
+    "name": "Don Juan & Miguel",
+    "category": "Dining"
+  },
+  "doordash": {
+    "name": "DoorDash",
+    "category": "Dining"
+  },
+  "dr talbots": {
+    "name": "Dr. Talbot's",
+    "category": "Pharmacy & Health"
+  },
+  "dragon moon": {
+    "name": "Dragon Moon Creations",
+    "category": "Shopping"
+  },
+  "dragons and beasties": {
+    "name": "Dragons and Beasties",
+    "category": "Shopping"
+  },
+  "dramabox": {
+    "name": "DramaBox",
+    "category": "Subscriptions"
+  },
+  "dramawave": {
+    "name": "DramaWave",
+    "category": "Subscriptions"
+  },
+  "dunkin": {
+    "name": "Dunkin",
+    "category": "Dining"
+  },
+  "dutch country hand": {
+    "name": "Dutch Country Hand-Rolled Pretzels",
+    "category": "Groceries"
+  },
+  "dutch lanes": {
+    "name": "Dutch Lanes",
+    "category": "Entertainment"
+  },
+  "e zpass": {
+    "name": "E-ZPass",
+    "category": "Tolls"
+  },
+  "eb german sommerfest": {
+    "name": "Eventbrite - German Sommerfest",
+    "category": "Entertainment"
+  },
+  "eb little and their": {
+    "name": "Eventbrite",
+    "category": "Entertainment"
+  },
+  "eb steampunk traveler": {
+    "name": "Eventbrite - Steampunk Traveler",
+    "category": "Entertainment"
+  },
+  "ebay": {
+    "name": "eBay",
+    "category": "Shopping"
+  },
+  "eclectic clay": {
+    "name": "Eclectic Clay",
+    "category": "Shopping"
+  },
+  "eden om": {
+    "name": "Eden Om",
+    "category": "Shopping"
+  },
+  "eft az008599": {
+    "name": "Electronic Funds Transfer (ATM)",
+    "category": "ATM Cash Withdrawal"
+  },
+  "el rodeo": {
+    "name": "El Rodeo Restaurant",
+    "category": "Dining"
+  },
+  "el serrano": {
+    "name": "El Serrano",
+    "category": "Dining"
+  },
+  "ellaola": {
+    "name": "EllaOla",
+    "category": "Personal Care"
+  },
+  "elliott s tom s": {
+    "name": "Elliott's / Tom's",
+    "category": "Shopping"
+  },
+  "empanada gourmet": {
+    "name": "Empanada Gourmet",
+    "category": "Dining"
+  },
+  "etsy": {
+    "name": "Etsy",
+    "category": "Shopping"
+  },
+  "eugene o neill": {
+    "name": "Eugene O'Neill Theatre",
+    "category": "Entertainment"
+  },
+  "exchange life": {
+    "name": "Exchange Life",
+    "category": "Shopping"
+  },
+  "expertpay": {
+    "name": "ExpertPay",
+    "category": "Alimony"
+  },
+  "expressive avenue": {
+    "name": "Expressive Avenue",
+    "category": "Shopping"
+  },
+  "eye associates of lanc": {
+    "name": "Eye Associates of Lancaster",
+    "category": "Pharmacy & Health"
+  },
+  "fabulous": {
+    "name": "Fabulous App",
+    "category": "Subscriptions"
+  },
+  "fao schwarz": {
+    "name": "FAO Schwarz",
+    "category": "Shopping"
+  },
+  "farbo co": {
+    "name": "Farbo Co.",
+    "category": "Shopping"
+  },
+  "fineartsaflutter": {
+    "name": "Fine Arts Aflutter",
+    "category": "Shopping"
+  },
+  "fiorentino s": {
+    "name": "Fiorentino's Italian Restaurant",
+    "category": "Dining"
+  },
+  "foot locker": {
+    "name": "Foot Locker",
+    "category": "Shopping"
+  },
+  "fox meadows": {
+    "name": "Fox Meadows Creamery",
+    "category": "Dining"
+  },
+  "freedom mastery": {
+    "name": "Freedom Mastery",
+    "category": "Shopping"
+  },
+  "friendlys": {
+    "name": "Friendly's",
+    "category": "Dining"
+  },
+  "fulton bank": {
+    "name": "Fulton Bank",
+    "category": "Banking & Transfers"
+  },
+  "fulton theatre": {
+    "name": "Fulton Theatre",
+    "category": "Entertainment"
+  },
+  "furrydelphia": {
+    "name": "Furrydelphia",
+    "category": "Entertainment"
+  },
+  "fursuitsupplies": {
+    "name": "FursuitSupplies.com",
+    "category": "Shopping"
+  },
+  "g s concessions": {
+    "name": "G&S Concessions",
+    "category": "Dining"
+  },
+  "g2a com": {
+    "name": "G2A.com",
+    "category": "Entertainment"
+  },
+  "gadgetometers": {
+    "name": "Gadgetometers",
+    "category": "Shopping"
+  },
+  "gateway parking": {
+    "name": "Gateway Parking Garage",
+    "category": "Parking"
+  },
+  "geico": {
+    "name": "GEICO",
+    "category": "Insurance"
+  },
+  "geisinger": {
+    "name": "Geisinger Health Plan",
+    "category": "Pharmacy & Health"
+  },
+  "giant": {
+    "name": "Giant",
+    "category": "Groceries"
+  },
+  "giant fuel": {
+    "name": "Giant Fuel",
+    "category": "Gas & Convenience"
+  },
+  "giftboxloveco": {
+    "name": "GiftBoxLoveCo",
+    "category": "Shopping"
+  },
+  "giftshopomniwilliampenn": {
+    "name": "Omni William Penn Gift Shop",
+    "category": "Shopping"
+  },
+  "ginza sushi": {
+    "name": "Ginza Sushi",
+    "category": "Dining"
+  },
+  "github": {
+    "name": "GitHub",
+    "category": "Software & Apps"
+  },
+  "gloss tangled manes": {
+    "name": "Gloss Tangled Manes",
+    "category": "Personal Care"
+  },
+  "go daddy": {
+    "name": "GoDaddy",
+    "category": "Subscriptions"
+  },
+  "godaddy": {
+    "name": "GoDaddy",
+    "category": "Subscriptions"
+  },
+  "gofndme": {
+    "name": "GoFundMe",
+    "category": "Donations & Political"
+  },
+  "goodbadtacky": {
+    "name": "GoodBadTacky",
+    "category": "Shopping"
+  },
+  "google aquile": {
+    "name": "Google Play - Aquile Reader",
+    "category": "Software & Apps"
+  },
+  "google chore focus": {
+    "name": "Google Play - Chore Focus",
+    "category": "Software & Apps"
+  },
+  "google city island": {
+    "name": "Google Play - City Island 6",
+    "category": "Entertainment"
+  },
+  "google hellohabit": {
+    "name": "Google Play - HelloHabit",
+    "category": "Software & Apps"
+  },
+  "google moodistory": {
+    "name": "Google Play - Moodistory",
+    "category": "Software & Apps"
+  },
+  "google my diary": {
+    "name": "Google Play - My Diary",
+    "category": "Software & Apps"
+  },
+  "google one": {
+    "name": "Google One",
+    "category": "Subscriptions"
+  },
+  "google recipe keeper": {
+    "name": "Google Play - Recipe Keeper",
+    "category": "Software & Apps"
+  },
+  "google reelshort": {
+    "name": "Google Play - ReelShort",
+    "category": "Subscriptions"
+  },
+  "google symptom mood": {
+    "name": "Google Play - Symptom & Mood",
+    "category": "Software & Apps"
+  },
+  "google tinyview": {
+    "name": "Google Play - Tinyview Comics",
+    "category": "Entertainment"
+  },
+  "google truecaller": {
+    "name": "Google Play - Truecaller",
+    "category": "Subscriptions"
+  },
+  "grand central": {
+    "name": "Grand Central Bagel Cafe",
+    "category": "Dining"
+  },
+  "grandpa joe s cand": {
+    "name": "Grandpa Joe's Candy Shop",
+    "category": "Groceries"
+  },
+  "great american cookies": {
+    "name": "Great American Cookies",
+    "category": "Dining"
+  },
+  "groupon": {
+    "name": "Groupon",
+    "category": "Entertainment"
+  },
+  "haha innovation": {
+    "name": "Haha Innovation Inc",
+    "category": "Shopping"
+  },
+  "happenbank": {
+    "name": "HappenBank",
+    "category": "Banking & Transfers"
+  },
+  "hardings family restau": {
+    "name": "Harding's Family Restaurant",
+    "category": "Dining"
+  },
+  "harvest cafe": {
+    "name": "Harvest Cafe",
+    "category": "Dining"
+  },
+  "high company": {
+    "name": "High Company",
+    "category": "Rent"
+  },
+  "highcompany": {
+    "name": "High Company",
+    "category": "Rent"
+  },
+  "hobbylobby": {
+    "name": "Hobby Lobby",
+    "category": "Shopping"
+  },
+  "holiday inn": {
+    "name": "Holiday Inn",
+    "category": "Travel & Transit"
+  },
+  "honeygrow": {
+    "name": "Honeygrow",
+    "category": "Dining"
+  },
+  "house of pizza": {
+    "name": "House of Pizza",
+    "category": "Dining"
+  },
+  "identogo": {
+    "name": "IdentoGO Fingerprinting",
+    "category": "Bills & Services"
+  },
+  "ihop": {
+    "name": "IHOP",
+    "category": "Dining"
+  },
+  "ikea paramus": {
+    "name": "IKEA",
+    "category": "Shopping"
+  },
+  "ikea paramus rest": {
+    "name": "IKEA Restaurant",
+    "category": "Dining"
+  },
+  "inktiger": {
+    "name": "InkTiger",
+    "category": "Shopping"
+  },
+  "iris altar crafts": {
+    "name": "Iris Altar Crafts",
+    "category": "Shopping"
+  },
+  "irs usataxpymt": {
+    "name": "IRS Tax Payment",
+    "category": "Government & Taxes"
+  },
+  "isaac s": {
+    "name": "Isaac's Craft Kitchen & Brewery",
+    "category": "Dining"
+  },
+  "isupportlgbtorg": {
+    "name": "Isupportlgbtorg",
+    "category": "Shopping"
+  },
+  "j and j farms": {
+    "name": "J & J Farms Animal Supply",
+    "category": "Pets"
+  },
+  "jackowick toys": {
+    "name": "Jackowick Toys",
+    "category": "Shopping"
+  },
+  "jelly room": {
+    "name": "The Jelly Room (Kitchen Kettle)",
+    "category": "Groceries"
+  },
+  "jewelry by dina": {
+    "name": "Jewelry by Dina",
+    "category": "Shopping"
+  },
+  "johnboyssnackshack": {
+    "name": "JohnBoy's Snack Shack",
+    "category": "Dining"
+  },
+  "jostens": {
+    "name": "Jostens",
+    "category": "Shopping"
+  },
+  "juicy crab": {
+    "name": "The Juicy Crab",
+    "category": "Dining"
+  },
+  "just press play": {
+    "name": "Just Press Play",
+    "category": "Shopping"
+  },
+  "justles": {
+    "name": "Justles LLC",
+    "category": "Shopping"
+  },
+  "kalina acosta": {
+    "name": "Kalina Acosta",
+    "category": "Shopping"
+  },
+  "kauffman": {
+    "name": "Kauffman's Fruit Farm",
+    "category": "Groceries"
+  },
+  "keep productions": {
+    "name": "Keep Productions",
+    "category": "Entertainment"
+  },
+  "kelly o s diner": {
+    "name": "Kelly O's Diner",
+    "category": "Dining"
+  },
+  "key city steampunk": {
+    "name": "Key City Steampunk Convention",
+    "category": "Entertainment"
+  },
+  "kfc": {
+    "name": "KFC",
+    "category": "Dining"
+  },
+  "kissel cleaners": {
+    "name": "Kissel Cleaners",
+    "category": "Bills & Services"
+  },
+  "knightweave": {
+    "name": "Knightweave",
+    "category": "Shopping"
+  },
+  "lairbrew": {
+    "name": "LairBrew Coffee",
+    "category": "Dining"
+  },
+  "lanc cnty conv center": {
+    "name": "Lancaster County Convention Center",
+    "category": "Entertainment"
+  },
+  "lancaster asian center": {
+    "name": "Lancaster Asian Center",
+    "category": "Groceries"
+  },
+  "lancaster general": {
+    "name": "Penn Medicine Lancaster General",
+    "category": "Pharmacy & Health"
+  },
+  "lancaster host": {
+    "name": "Wyndham Lancaster Resort",
+    "category": "Travel & Transit"
+  },
+  "lancaster prkng author": {
+    "name": "Lancaster Parking Authority",
+    "category": "Parking"
+  },
+  "lancaster radiology": {
+    "name": "Lancaster Radiology Associates",
+    "category": "Pharmacy & Health"
+  },
+  "lancaster resort": {
+    "name": "Wyndham Lancaster Resort",
+    "category": "Travel & Transit"
+  },
+  "lanco tire": {
+    "name": "Lanco Tire & Auto Service",
+    "category": "Auto & DMV"
+  },
+  "lapp valley farm": {
+    "name": "Lapp Valley Farm",
+    "category": "Groceries"
+  },
+  "leanna renee hiebe": {
+    "name": "Leanna Renee Hieber (Author)",
+    "category": "Shopping"
+  },
+  "lego": {
+    "name": "LEGO Store",
+    "category": "Shopping"
+  },
+  "lemongrass": {
+    "name": "Lemongrass Thai Restaurant",
+    "category": "Dining"
+  },
+  "lendingclub": {
+    "name": "LendingClub",
+    "category": "Bills & Services"
+  },
+  "levengoods": {
+    "name": "Levengoods of Lancaster",
+    "category": "Dining"
+  },
+  "liberty war bird": {
+    "name": "Liberty Warbird Association",
+    "category": "Entertainment"
+  },
+  "lincare": {
+    "name": "Lincare",
+    "category": "Pharmacy & Health"
+  },
+  "lizard lam": {
+    "name": "Lizard Lam",
+    "category": "Shopping"
+  },
+  "lombardo s": {
+    "name": "Lombardo's Restaurant",
+    "category": "Dining"
+  },
+  "longhorn": {
+    "name": "LongHorn Steakhouse",
+    "category": "Dining"
+  },
+  "love park": {
+    "name": "Love Park Parking Garage",
+    "category": "Parking"
+  },
+  "lowe s": {
+    "name": "Lowe's",
+    "category": "Shopping"
+  },
+  "lowes": {
+    "name": "Lowe's",
+    "category": "Shopping"
+  },
+  "loxleys": {
+    "name": "Loxley's Restaurant",
+    "category": "Dining"
+  },
+  "lucky 13 toys": {
+    "name": "Lucky 13 Toys",
+    "category": "Shopping"
+  },
+  "lucky dog cafe": {
+    "name": "Lucky Dog Cafe",
+    "category": "Dining"
+  },
+  "lucy darling": {
+    "name": "Lucy Darling Tour",
+    "category": "Entertainment"
+  },
+  "lyndon diner": {
+    "name": "Lyndon Diner",
+    "category": "Dining"
+  },
+  "madison music": {
+    "name": "Madison Music",
+    "category": "Shopping"
+  },
+  "makestickers": {
+    "name": "MakeStickers.com",
+    "category": "Shopping"
+  },
+  "maklabu": {
+    "name": "Maklabu GmbH (Calligraphr)",
+    "category": "Software & Apps"
+  },
+  "marleys country goods": {
+    "name": "Marley's Country Goods",
+    "category": "Shopping"
+  },
+  "masabi": {
+    "name": "Pittsburgh Regional Transit",
+    "category": "Travel & Transit"
+  },
+  "mcdonald": {
+    "name": "McDonald's",
+    "category": "Dining"
+  },
+  "mean cup": {
+    "name": "Mean Cup Coffee",
+    "category": "Dining"
+  },
+  "meduseld meadery": {
+    "name": "Meduseld Meadery",
+    "category": "Dining"
+  },
+  "mekatos": {
+    "name": "Mekatos Eatery",
+    "category": "Dining"
+  },
+  "mellow square coffee": {
+    "name": "Mellow Square Coffee",
+    "category": "Dining"
+  },
+  "members 1st": {
+    "name": "Members 1st Federal Credit Union",
+    "category": "Banking & Transfers"
+  },
+  "metropolis parking": {
+    "name": "Metropolis Parking",
+    "category": "Parking"
+  },
+  "michaels stores": {
+    "name": "Michaels",
+    "category": "Shopping"
+  },
+  "micks all american": {
+    "name": "Mick's All American Pub",
+    "category": "Dining"
+  },
+  "microsoft store": {
+    "name": "Microsoft Store",
+    "category": "Software & Apps"
+  },
+  "miller s ale house": {
+    "name": "Miller's Ale House",
+    "category": "Dining"
+  },
+  "miller s smorgasbord": {
+    "name": "Miller's Smorgasbord",
+    "category": "Dining"
+  },
+  "millers smorgasbord": {
+    "name": "Miller's Smorgasbord",
+    "category": "Dining"
+  },
+  "mimmos restaurant": {
+    "name": "Mimmo's Restaurant",
+    "category": "Dining"
+  },
+  "mission bbq": {
+    "name": "Mission BBQ",
+    "category": "Dining"
+  },
+  "mobile pay t2": {
+    "name": "Mobile Pay T2 Parking",
+    "category": "Parking"
+  },
+  "model society": {
+    "name": "Model Society",
+    "category": "Subscriptions"
+  },
+  "moderneyes optical": {
+    "name": "Moderneyes Optical",
+    "category": "Dr. Visit"
+  },
+  "monthly interest paid": {
+    "name": "Monthly Interest Paid",
+    "category": "Income / Deposits"
+  },
+  "moore desserts": {
+    "name": "Moore Desserts",
+    "category": "Dining"
+  },
+  "mr stickys": {
+    "name": "Mr. Sticky's",
+    "category": "Dining"
+  },
+  "mrs grossmans": {
+    "name": "Mrs. Grossman's Stickers",
+    "category": "Shopping"
+  },
+  "mta nyct": {
+    "name": "MTA New York City Transit",
+    "category": "Travel & Transit"
+  },
+  "mutual of omaha": {
+    "name": "Mutual of Omaha",
+    "category": "Insurance"
+  },
+  "my arm can fly": {
+    "name": "My Arm Can Fly",
+    "category": "Shopping"
+  },
+  "natasha rose art": {
+    "name": "Natasha Rose Art",
+    "category": "Shopping"
+  },
+  "nayax": {
+    "name": "Nayax Vending",
+    "category": "Dining"
+  },
+  "netflix": {
+    "name": "Netflix",
+    "category": "Subscriptions"
+  },
+  "newark": {
+    "name": "Newark",
+    "category": "Uncategorized"
+  },
+  "no": {
+    "name": "No. 1 Chinese Restaurant",
+    "category": "Dining"
+  },
+  "no 1 chinese": {
+    "name": "No. 1 Chinese Restaurant",
+    "category": "Dining"
+  },
+  "nonprofit blindness": {
+    "name": "Nonprofit Blindness Donation",
+    "category": "Donations & Political"
+  },
+  "normans": {
+    "name": "Norman's",
+    "category": "Dining"
+  },
+  "north shore tavern": {
+    "name": "North Shore Tavern",
+    "category": "Dining"
+  },
+  "olo 148 hg": {
+    "name": "Honeygrow",
+    "category": "Dining"
+  },  
+  "olive basin": {
+    "name": "Olive Basin",
+    "category": "Groceries"
+  },
+  "olive garden": {
+    "name": "Olive Garden",
+    "category": "Dining"
+  },
+  "ooze life": {
+    "name": "Ooze Life",
+    "category": "Shopping"
+  },
+  "oracle quills": {
+    "name": "Oracle Quills",
+    "category": "Shopping"
+  },
+  "oregon dairy": {
+    "name": "Oregon Dairy",
+    "category": "Groceries"
+  },
+  "overture 3d": {
+    "name": "Overture 3D",
+    "category": "Shopping"
+  },
+  "pa child abuse cert": {
+    "name": "PA Child Abuse History Clearance",
+    "category": "Government & Taxes"
+  },
+  "paddle com": {
+    "name": "Paddle.com Software",
+    "category": "Software & Apps"
+  },
+  "pai atm": {
+    "name": "ATM Withdrawal",
+    "category": "Banking & Transfers"
+  },
+  "panera": {
+    "name": "Panera Bread",
+    "category": "Dining"
+  },
+  "pappy s kettle": {
+    "name": "Pappy's Kettle Korn",
+    "category": "Groceries"
+  },
+  "par mar": {
+    "name": "BP / Par Mar Stores",
+    "category": "Gas & Convenience"
+  },
+  "park city diner": {
+    "name": "Park City Diner",
+    "category": "Dining"
+  },
+  "park nine diner": {
+    "name": "Park Nine Diner",
+    "category": "Dining"
+  },
+  "pastel rosii": {
+    "name": "Pastel Rosii",
+    "category": "Shopping"
+  },
+  "path tapp": {
+    "name": "Path Tapp Pay and Go",
+    "category": "Travel & Transit"
+  },
+  "paypal": {
+    "name": "PayPal",
+    "category": "Transfers & Payments"
+  },
+  "pedicab ride": {
+    "name": "NYC Pedicab",
+    "category": "Travel & Transit"
+  },
+  "pennci": {
+    "name": "Penn Cinema",
+    "category": "Entertainment"
+  },
+  "penncinema": {
+    "name": "Penn Cinema",
+    "category": "Entertainment"
+  },
+  "penndot": {
+    "name": "PennDOT",
+    "category": "Auto & DMV"
+  },
+  "percent impact": {
+    "name": "Percent Impact Donation",
+    "category": "Donations & Political"
+  },
+  "pet supplies": {
+    "name": "Pet Supplies Plus",
+    "category": "Pets"
+  },
+  "phantom of broadway": {
+    "name": "The Phantom of the Opera",
+    "category": "Entertainment"
+  },
+  "picasso pizza": {
+    "name": "Picasso Pizza",
+    "category": "Dining"
+  },
+  "piper belle s bbq": {
+    "name": "Piper Belle's BBQ",
+    "category": "Dining"
+  },
+  "pizzeria": {
+    "name": "Local Pizzeria",
+    "category": "Dining"
+  },
+  "pmusa": {
+    "name": "ParkMobile Lancaster",
+    "category": "Parking"
+  },
+  "pnc bank": {
+    "name": "PNC Bank",
+    "category": "Banking & Transfers"
+  },
+  "pop up lockers": {
+    "name": "Pop Up Lockers",
+    "category": "Entertainment"
+  },
+  "pp fix it": {
+    "name": "PayPal - Fix It",
+    "category": "Transfers & Payments"
+  },
+  "pp igor bass": {
+    "name": "PayPal - Igor Bass",
+    "category": "Transfers & Payments"
+  },
+  "pp suezen dyes": {
+    "name": "PayPal - Suezen Dyes",
+    "category": "Shopping"
+  },
+  "pp till we have": {
+    "name": "PayPal - Till We Have",
+    "category": "Transfers & Payments"
+  },
+  "ppl eu": {
+    "name": "PPL Electric Utilities",
+    "category": "Utilities"
+  },
+  "primanti bros": {
+    "name": "Primanti Bros.",
+    "category": "Dining"
+  },
+  "quips pub": {
+    "name": "Quips Pub",
+    "category": "Dining"
+  },
+  "rabbittran": {
+    "name": "Rabbittransit",
+    "category": "Travel & Transit"
+  },
+  "reading china": {
+    "name": "Reading China & Glass",
+    "category": "Shopping"
+  },
+  "recreation gov": {
+    "name": "Recreation.gov",
+    "category": "Travel & Transit"
+  },
+  "red lobster": {
+    "name": "Red Lobster",
+    "category": "Dining"
+  },
+  "red robin": {
+    "name": "Red Robin",
+    "category": "Dining"
+  },
+  "reel cinemas": {
+    "name": "Reel Cinemas",
+    "category": "Entertainment"
+  },
+  "restaurant store": {
+    "name": "The Restaurant Store",
+    "category": "Shopping"
+  },
+  "rice cart": {
+    "name": "NYC Street Food Cart",
+    "category": "Dining"
+  },
+  "robb pearlman": {
+    "name": "Robb Pearlman (Author)",
+    "category": "Shopping"
+  },
+  "rock n reuben": {
+    "name": "Rock N Reuben",
+    "category": "Dining"
+  },
+  "rondee productions": {
+    "name": "Rondee Productions",
+    "category": "Entertainment"
+  },
+  "rosariosprontopi": {
+    "name": "Rosario's Pronto Pizza",
+    "category": "Dining"
+  },
+  "roundbreads": {
+    "name": "Roundbreads",
+    "category": "Dining"
+  },
+  "rover com": {
+    "name": "Rover Pet Care",
+    "category": "Pets"
+  },
+  "roy rogers": {
+    "name": "Roy Rogers",
+    "category": "Dining"
+  },
+  "royal farms": {
+    "name": "Royal Farms",
+    "category": "Gas & Convenience"
+  },
+  "ruby thai": {
+    "name": "Ruby Thai Kitchen",
+    "category": "Dining"
+  },
+  "s clyde weaver": {
+    "name": "S. Clyde Weaver",
+    "category": "Groceries"
+  },
+  "sally beauty": {
+    "name": "Sally Beauty",
+    "category": "Personal Care"
+  },
+  "sam bly design": {
+    "name": "Sam Bly Design",
+    "category": "Shopping"
+  },
+  "san francisco puff": {
+    "name": "San Francisco Puff",
+    "category": "Groceries"
+  },
+  "santander arena": {
+    "name": "Santander Arena",
+    "category": "Entertainment"
+  },
+  "santas money": {
+    "name": "Santa's Money",
+    "category": "Income / Deposits"
+  },
+  "sazon on wheels": {
+    "name": "Sazon on Wheels",
+    "category": "Dining"
+  },
+  "sbarro": {
+    "name": "Sbarro",
+    "category": "Dining"
+  },
+  "scholastic": {
+    "name": "Scholastic",
+    "category": "Shopping"
+  },
+  "schoolcafe": {
+    "name": "SchoolCafe",
+    "category": "Dining"
+  },
+  "secret squirrel": {
+    "name": "Secret Squirrel",
+    "category": "Shopping"
+  },
+  "septa": {
+    "name": "SEPTA",
+    "category": "Travel & Transit"
+  },
+  "shake shack": {
+    "name": "Shake Shack",
+    "category": "Dining"
+  },
+  "sheetz": {
+    "name": "Sheetz",
+    "category": "Gas & Convenience"
+  },
+  "sheraton": {
+    "name": "Sheraton Hotels",
+    "category": "Travel & Transit"
+  },
+  "shoe carnival": {
+    "name": "Shoe Carnival",
+    "category": "Shopping"
+  },
+  "shogun": {
+    "name": "Shogun Japanese Steakhouse",
+    "category": "Dining"
+  },
+  "shopgapogoods": {
+    "name": "Shopgapogoods",
+    "category": "Shopping"
+  },
+  "shownets": {
+    "name": "Shownets 480",
+    "category": "Internet Connectivity"
+  },
+  "siena bakehouse": {
+    "name": "Siena Bakehouse",
+    "category": "Dining"
+  },
+  "sienna mercato": {
+    "name": "Sienna Mercato",
+    "category": "Dining"
+  },
+  "skechers": {
+    "name": "Skechers",
+    "category": "Shopping"
+  },
+  "sonic drive": {
+    "name": "Sonic Drive-In",
+    "category": "Dining"
+  },
+  "special event fun": {
+    "name": "Special Event Fun",
+    "category": "Entertainment"
+  },
+  "speedway": {
+    "name": "Speedway",
+    "category": "Gas & Convenience"
+  },
+  "spharr prk": {
+    "name": "Passport Parking",
+    "category": "Parking"
+  },
+  "spirit halloween": {
+    "name": "Spirit Halloween",
+    "category": "Shopping"
+  },
+  "squirreled away": {
+    "name": "Squirreled Away Studio",
+    "category": "Shopping"
+  },
+  "staples": {
+    "name": "Staples",
+    "category": "Shopping"
+  },
+  "starbucks": {
+    "name": "Starbucks",
+    "category": "Dining"
+  },
+  "stat club of maryl": {
+    "name": "Star Trek Association of Towson (Shore Leave)",
+    "category": "Entertainment"
+  },
+  "stauffers": {
+    "name": "Stauffers of Kissel Hill",
+    "category": "Groceries"
+  },
+  "steam purchase": {
+    "name": "Steam",
+    "category": "Entertainment"
+  },
+  "steamgames": {
+    "name": "Steam",
+    "category": "Entertainment"
+  },
+  "stickii": {
+    "name": "Stickii",
+    "category": "Subscriptions"
+  },
+  "stimara": {
+    "name": "Stimara",
+    "category": "Shopping"
+  },
+  "stir fry 88": {
+    "name": "Stir Fry 88",
+    "category": "Dining"
+  },
+  "storenvy": {
+    "name": "Storenvy",
+    "category": "Shopping"
+  },
+  "storyreel": {
+    "name": "StoryReel",
+    "category": "Subscriptions"
+  },
+  "strasburg rail": {
+    "name": "Strasburg Rail Road",
+    "category": "Entertainment"
+  },
+  "street corner": {
+    "name": "Street Corner News",
+    "category": "Convience Store"
+  },
+  "studbee": {
+    "name": "Studbee",
+    "category": "Shopping"
+  },
+  "sunoco": {
+    "name": "Sunoco",
+    "category": "Gas & Convenience"
+  },
+  "swiftflicktv": {
+    "name": "SwiftFlickTV",
+    "category": "Subscriptions"
+  },
+  "sxr apparel": {
+    "name": "SXR Apparel",
+    "category": "Shopping"
+  },
+  "synergetic": {
+    "name": "Synergetic Communications",
+    "category": "Bills & Services"
+  },
+  "t g toys": {
+    "name": "T&G Toys",
+    "category": "Shopping"
+  },
+  "t mobile": {
+    "name": "T-Mobile",
+    "category": "Bills & Services"
+  },
+  "taco bell": {
+    "name": "Taco Bell",
+    "category": "Dining"
+  },
+  "target": {
+    "name": "Target",
+    "category": "Shopping"
+  },
+  "taste of the 50": {
+    "name": "DJ's Taste of the 50's",
+    "category": "Dining"
+  },
+  "td bank": {
+    "name": "TD Bank",
+    "category": "Banking & Transfers"
+  },
+  "teamcare": {
+    "name": "TeamCare Health",
+    "category": "Pharmacy & Health"
+  },
+  "temu": {
+    "name": "Temu",
+    "category": "Shopping"
+  },
+  "texas roadhouse": {
+    "name": "Texas Roadhouse",
+    "category": "Dining"
+  },
+  "that fish place": {
+    "name": "That Fish Place",
+    "category": "Pets"
+  },
+  "the art of mary m": {
+    "name": "The Art of Mary M",
+    "category": "Shopping"
+  },
+  "the beard baron": {
+    "name": "The Beard Baron",
+    "category": "Personal Care"
+  },
+  "the gauchos way": {
+    "name": "The Gauchos Way",
+    "category": "Dining"
+  },
+  "the general nerder": {
+    "name": "The General Nerdery",
+    "category": "Shopping"
+  },
+  "the gift card shop": {
+    "name": "The Gift Card Shop",
+    "category": "Shopping"
+  },
+  "the goulet pen": {
+    "name": "The Goulet Pen Company",
+    "category": "Shopping"
+  },
+  "the lancaster disp": {
+    "name": "The Lancaster Dispensary",
+    "category": "Pharmacy & Health"
+  },
+  "the logan": {
+    "name": "The Logan Hotel",
+    "category": "Travel & Transit"
+  },
+  "the melting pot": {
+    "name": "The Melting Pot",
+    "category": "Dining"
+  },
+  "the midnight oil": {
+    "name": "The Midnight Oil",
+    "category": "Dining"
+  },
+  "the plant witch": {
+    "name": "The Plant Witch",
+    "category": "Shopping"
+  },
+  "think quick events": {
+    "name": "Think Quick Events",
+    "category": "Entertainment"
+  },
+  "thoze guyz": {
+    "name": "Thoze Guyz Pizza",
+    "category": "Dining"
+  },
+  "thrift books": {
+    "name": "ThriftBooks",
+    "category": "Shopping"
+  },
+  "tiki tea": {
+    "name": "Tiki Tea",
+    "category": "Dining"
+  },
+  "tj s ice cream": {
+    "name": "TJ's Ice Cream",
+    "category": "Dining"
+  },
+  "tmobile": {
+    "name": "T-Mobile",
+    "category": "Bills & Services"
+  },
+  "turkey hill": {
+    "name": "Turkey Hill",
+    "category": "Gas & Convenience"
+  },
+  "tw ponessa": {
+    "name": "T.W. Ponessa & Associates",
+    "category": "Pharmacy & Health"
+  },
+  "typora": {
+    "name": "Typora",
+    "category": "Software & Apps"
+  },
+  "uber": {
+    "name": "Uber",
+    "category": "Travel & Transit"
+  },
+  "ugi utilities": {
+    "name": "UGI Utilities",
+    "category": "Utilities"
+  },
+  "uncle leroy s cand": {
+    "name": "Uncle Leroy's Candy Kitchen",
+    "category": "Groceries"
+  },
+  "uniquely morbid": {
+    "name": "Uniquely Morbid",
+    "category": "Shopping"
+  },
+  "upmc": {
+    "name": "UPMC Health",
+    "category": "Pharmacy & Health"
+  },
+  "valve": {
+    "name": "Steam / Valve",
+    "category": "Entertainment"
+  },
+  "vecu": {
+    "name": "Vécu Bakery",
+    "category": "Bakery"
+  },
+  "venmo": {
+    "name": "Venmo",
+    "category": "Transfers & Payments"
+  },
+  "victory brewing": {
+    "name": "Victory Brewing Company",
+    "category": "Dining"
+  },
+  "vinnythozeguyzpi": {
+    "name": "Vinny & Thoze Guyz Pizza",
+    "category": "Dining"
+  },
+  "vioc": {
+    "name": "Valvoline Instant Oil Change",
+    "category": "Auto & DMV"
+  },
+  "vito s italian": {
+    "name": "Vito's Italian Restaurant",
+    "category": "Dining"
+  },
+  "wal mart": {
+    "name": "Walmart",
+    "category": "Shopping"
+  },
+  "walmart": {
+    "name": "Walmart",
+    "category": "Shopping"
+  },
+  "wawa": {
+    "name": "Wawa",
+    "category": "Gas & Convenience"
+  },
+  "wegmans": {
+    "name": "Wegmans",
+    "category": "Groceries"
+  },
+  "weis markets": {
+    "name": "Weis Markets",
+    "category": "Groceries"
+  },
+  "welcome to last": {
+    "name": "Last Call Coffee",
+    "category": "Dining"
+  },
+  "whmzcoat": {
+    "name": "WhmZcoat",
+    "category": "Shopping"
+  },
+  "wine and spirits": {
+    "name": "Fine Wine & Good Spirits",
+    "category": "Liquor Store"
+  },
+  "wm supercenter": {
+    "name": "Walmart",
+    "category": "Shopping"
+  },
+  "wyndham": {
+    "name": "Wyndham Hotels & Resorts",
+    "category": "Travel & Transit"
+  },
+  "yealy eye": {
+    "name": "Yealy Eye Care",
+    "category": "Pharmacy & Health"
+  },
+  "york state fair": {
+    "name": "York State Fair",
+    "category": "Entertainment"
+  },
+  "youtube": {
+    "name": "Google / YouTube",
+    "category": "Subscriptions"
+  },
+  "ztrip": {
+    "name": "zTrip Taxi",
+    "category": "Travel & Transit"
+  }
+}
