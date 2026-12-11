@@ -1,0 +1,45 @@
+Transfer my financial data from `2026-Checking.xlsx` into `Budget_Planner.xlsx` without breaking any formulas, dropdowns, conditional formatting, or embedded charts. Follow these exact mapping rules:
+
+1. CLEAN SAMPLE DATA FIRST:
+   - Clear all sample data values in:
+     • `3. Transaction Log` (rows 5–104, keeping Column E formulas intact)
+     • `2. Recurring Bills` (rows 8–27)
+     • `5. Debt Payoff Tracker` (rows 11–18 only—do NOT touch rows 9–10 headers, row 19 totals, or rows 21–34 projection formulas)
+   - Keep all header rows, formulas, data validations, and styling intact.
+
+2. UPDATE `1. Setup` (Rows 6–23):
+   - Update biweekly income targets in Column D based on my actual biweekly payroll deposits (`DBITPRO LLC PAYROLL` = $4,403.46 biweekly; `Santa's Money` / extra deposits = average biweekly amount or $0 if irregular).
+   - Map my expense categories from `2026-Checking.xlsx` into the existing 18 master category rows (`A6:A23`)—renaming rows in place rather than inserting rows so `4. Biweekly Dashboard` and `6. Annual Overview` stay linked:
+     • `Income / Deposits` -> `Paycheck 1 (Biweekly)`, `Paycheck 2 (Biweekly)`, or `Side Hustle / Extra`
+     • `Rent` (`High Company`) -> `Rent / Mortgage` (Needs (50%))
+     • `Utilities` (`PPL Electric`, `UGI`) -> `Electric, Gas & Water` (Needs (50%))
+     • `Internet Connectivity` & phone (`T-Mobile`, `Shownets`) -> `Internet & Phone` (Needs (50%))
+     • `Groceries` & `Bakery` -> `Groceries` (Needs (50%))
+     • `Gas & Convenience`, `Auto & DMV`, `Tolls`, `Parking` -> `Gas & Transit` (Needs (50%))
+     • `Insurance` (`GEICO`, `Mutual of Omaha`, `DeltaCare`) & `Pharmacy & Health` / `Dr. Visit` (`Geisinger Health Plan`, `CVS`, `UPMC`, `T.W. Ponessa`) -> `Insurance & Medical` (rename row 11, Needs (50%))
+     • `Alimony` (`ExpertPay`) & `Bills & Services` (`City Self Storage`, `Kissel Cleaners`, etc.) -> `Alimony & Fixed Bills` (rename row 12 or replace unused row in Needs (50%), shifting `Minimum Debt Payments` within rows 9–15)
+     • `Dining` & `Dining & Beverages` -> `Dining Out & Coffee` (Wants (30%))
+     • `Subscriptions` & `Software & Apps` -> `Subscriptions & Streaming` (Wants (30%))
+     • `Shopping`, `Personal Care`, `Pets`, `Donations & Political`, `Uncategorized` -> `Shopping & Personal Care` (Wants (30%))
+     • `Entertainment` & `Travel & Transit` -> `Entertainment & Fun` (Wants (30%))
+     • `Credit Card Payment` (`Chase Credit Card`, `Capital One`, `Comenity`) & loan payments (`LendingClub`, `HappenBank`) -> `Minimum Debt Payments` (Needs (50%)) or `Extra Debt Payoff` (Savings/Debt (20%))
+     • `Banking & Transfers` & `Transfers & Payments` (`TD Bank`, `Capital One 360 Checking`, `PayPal`, `Venmo`, `ATM`) -> Map savings transfers to `Emergency Fund` / `Sinking Funds Transfer` (Savings/Debt (20%)), or exclude internal checking transfers if double-counted.
+   - Set realistic biweekly targets in Column D based on my 2026 historical monthly averages divided by 2.
+
+3. POPULATE `2. Recurring Bills` (Rows 8–27):
+   - Populate recurring fixed bills detected in my transaction history (`High Company` Rent, `ExpertPay` Alimony, `Geisinger Health Plan`, `PPL Electric`, `UGI Utilities`, `T-Mobile`, `GEICO`, `Mutual of Omaha`, `DeltaCare`, `City Self Storage`, `Chase Credit Card`, `Capital One`, `LendingClub`, `HappenBank`, `Netflix`, `Google / YouTube`).
+   - Assign each bill to `Paycheck 1` (due days 1–14) or `Paycheck 2` (due days 15–31) based on historical withdrawal dates, and mark December bills already paid on or before 2026-12-07 as `Paid` (all others `Unpaid`).
+
+4. POPULATE `3. Transaction Log` (Starting at Row 5, expanding ranges if >100 rows):
+   - Copy all transactions from `2026-Checking.xlsx`. If more than 100 rows are added, extend the Column E formula (`=IF(D5="","",IFERROR(INDEX('1. Setup'!$B$6:$B$23,MATCH(D5,'1. Setup'!$A$6:$A$23,0)),"Expense"))`), data validations, and all `SUMIFS` ranges on `4. Biweekly Dashboard` and `6. Annual Overview` to cover the last transaction row.
+   - Map columns strictly as:
+     • Column A (`Date`): Date formatted as `YYYY-MM-DD`
+     • Column B (`Paycheck Period`): `Paycheck 1` if day of month is 1–14 (or matches first paycheck cycle of the month), `Paycheck 2` if day of month is 15–31
+     • Column C (`Merchant / Description`): `Merchant` (with `Transaction Description` details if helpful)
+     • Column D (`Category`): Exact matching category name from `1. Setup` (`A6:A23`)
+     • Column E (`Type`): Keep existing `INDEX/MATCH` formula referencing `'1. Setup'`
+     • Column F (`Amount`): Positive number (`ABS(Amount)`)—do NOT copy negative signs, because the dashboard uses `Type` (`Income` vs. `Expense`) to calculate totals
+     • Column G (`Notes`): Original `Category` from `2026-Checking.xlsx`
+
+5. PRE-FILL `5. Debt Payoff Tracker` (Rows 11–18):
+   - List the recurring debt/loan accounts seen in my transactions (`Chase Credit Card`, `Capital One`, `Comenity Credit Card`, `LendingClub`, `HappenBank`) in rows 11–15 with their observed monthly payments in Column F (`Min. Monthly Payment`), keeping Columns G–J formulas intact and leaving `Starting Balance` (Col C), `Current Balance` (Col D), and `APR %` (Col E) highlighted for me to fill in.
